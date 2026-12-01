@@ -1,0 +1,1500 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muaz Al Baihaqi — Portofolio & Repository</title>
+    <meta name="description" content="Portofolio dan daftar repository milik Muaz Al Baihaqi." />
+    <meta property="og:title" content="Muaz Al Baihaqi — Portofolio & Repository" />
+    <meta property="og:description" content="Portofolio dan daftar repository milik Muaz Al Baihaqi." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* =====================================================================
+       * GAYA NEOBRUTALISM (TERANG & GELAP)
+       * ===================================================================== */
+      :root {
+        --bg: #f7f5ee;
+        --surface: #ffffff;
+        --surface-soft: #fef9c3;
+        --surface-muted: #f7f5ee;
+        --text: #09090b;
+        --text-muted: #3f3f46;
+        --border: #09090b;
+        --shadow-color: #09090b;
+        --accent-yellow: #facc15;
+        --accent-yellow-hover: #fde047;
+        --accent-blue: #2563eb;
+        --accent-blue-hover: #1d4ed8;
+        --danger-bg: #fee2e2;
+        --danger-text: #7f1d1d;
+      }
+
+      html.dark {
+        --bg: #121214;
+        --surface: #1c1c20;
+        --surface-soft: #18181c;
+        --surface-muted: #161619;
+        --text: #fafafa;
+        --text-muted: #d4d4d8;
+        --border: #fafafa;
+        --shadow-color: #fafafa;
+        --accent-yellow: #facc15;
+        --accent-yellow-hover: #fde047;
+        --accent-blue: #2563eb;
+        --accent-blue-hover: #3b82f6;
+        --danger-bg: #450a0a;
+        --danger-text: #fecaca;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        transition: background-color 150ms ease, color 150ms ease;
+      }
+
+      ::selection {
+        background: var(--accent-yellow);
+        color: #09090b;
+      }
+
+      h1, h2, h3, .font-display {
+        font-family: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+        margin: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button, input, select {
+        font-family: inherit;
+      }
+
+      .font-mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1152px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      /* Fokus Aksesibel */
+      :focus-visible {
+        outline: 2px solid var(--accent-blue);
+        outline-offset: 2px;
+      }
+
+      /* =====================================================================
+       * HEADER (3 ZONA)
+       * ===================================================================== */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background-color: var(--bg);
+        border-bottom: 2px solid var(--border);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+
+      .brand-link {
+        font-family: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .nav-links {
+        display: none;
+        align-items: center;
+        gap: 28px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 768px) {
+        .nav-links {
+          display: flex;
+        }
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-underline-offset: 4px;
+      }
+
+      .nav-links a:hover {
+        color: var(--accent-blue);
+        text-decoration: underline;
+      }
+
+      html.dark .nav-links a:hover {
+        color: var(--accent-yellow);
+      }
+
+      /* =====================================================================
+       * TOMBOL NEOBRUTALISM
+       * ===================================================================== */
+      .neo-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        border: 2px solid var(--border);
+        border-radius: 6px;
+        padding: 8px 14px;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.2;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        background-color: var(--surface);
+        color: var(--text);
+        box-shadow: 3px 3px 0 0 var(--shadow-color);
+        transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          background-color 150ms ease;
+      }
+
+      .neo-btn:hover:not(:disabled) {
+        transform: translate(1.5px, 1.5px);
+        box-shadow: 1px 1px 0 0 var(--shadow-color);
+      }
+
+      .neo-btn:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+
+      .neo-btn-yellow {
+        background-color: var(--accent-yellow);
+        color: #09090b;
+      }
+
+      .neo-btn-yellow:hover:not(:disabled) {
+        background-color: var(--accent-yellow-hover);
+      }
+
+      .neo-btn-blue {
+        background-color: var(--accent-blue);
+        color: #ffffff;
+      }
+
+      .neo-btn-blue:hover:not(:disabled) {
+        background-color: var(--accent-blue-hover);
+      }
+
+      .neo-btn-sm {
+        padding: 6px 12px;
+        font-size: 12px;
+        box-shadow: 2px 2px 0 0 var(--shadow-color);
+      }
+
+      /* =====================================================================
+       * BAGIAN 1: PROFIL (FOTO BULAT KIRI + 3 BARIS KANAN)
+       * ===================================================================== */
+      .section-divider {
+        border-bottom: 2px solid var(--border);
+      }
+
+      .profile-section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+      }
+
+      @media (min-width: 1024px) {
+        .profile-section {
+          padding-top: 64px;
+          padding-bottom: 64px;
+        }
+      }
+
+      .profile-box {
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--surface);
+        box-shadow: 6px 6px 0 0 var(--shadow-color);
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 768px) {
+        .profile-box {
+          grid-template-columns: 4fr 8fr;
+        }
+      }
+
+      .profile-photo-col {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 36px;
+        background-color: var(--surface-soft);
+        border-bottom: 2px solid var(--border);
+      }
+
+      @media (min-width: 768px) {
+        .profile-photo-col {
+          border-bottom: none;
+          border-right: 2px solid var(--border);
+        }
+      }
+
+      .avatar-circle {
+        width: 192px;
+        height: 192px;
+        border-radius: 9999px;
+        border: 2px solid var(--border);
+        background-color: #ffffff;
+        box-shadow: 4px 4px 0 0 var(--shadow-color);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .avatar-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .profile-info-col {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .profile-row {
+        padding: 24px 28px;
+        border-bottom: 2px solid var(--border);
+      }
+
+      .profile-row:last-child {
+        border-bottom: none;
+      }
+
+      .profile-row-desc {
+        flex: 1;
+        display: flex;
+        align-items: center;
+      }
+
+      .profile-row-actions {
+        background-color: var(--surface-muted);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .profile-name {
+        font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        line-height: 1.12;
+        text-wrap: balance;
+      }
+
+      .profile-bio {
+        max-width: 62ch;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--text-muted);
+        line-height: 1.6;
+      }
+
+      /* =====================================================================
+       * BAGIAN 2: REPOSITORY (GRID 2 KOLOM)
+       * ===================================================================== */
+      .repo-section {
+        padding-top: 48px;
+        padding-bottom: 56px;
+      }
+
+      .repo-header {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+        border-bottom: 2px solid var(--border);
+      }
+
+      @media (min-width: 640px) {
+        .repo-header {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      .repo-title {
+        font-size: clamp(1.5rem, 2.5vw, 1.95rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .repo-subtitle {
+        margin-top: 4px;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-muted);
+      }
+
+      .header-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .toolbar {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+
+      @media (min-width: 1024px) {
+        .toolbar {
+          grid-template-columns: 5fr 7fr;
+          align-items: center;
+        }
+      }
+
+      .search-wrap {
+        position: relative;
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text-muted);
+        pointer-events: none;
+      }
+
+      .neo-input {
+        width: 100%;
+        border: 2px solid var(--border);
+        border-radius: 6px;
+        background-color: var(--surface);
+        color: var(--text);
+        padding: 10px 14px 10px 38px;
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 3px 3px 0 0 var(--shadow-color);
+      }
+
+      .neo-input::placeholder {
+        color: #71717a;
+      }
+
+      .filter-group-right {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+      }
+
+      @media (min-width: 1024px) {
+        .filter-group-right {
+          justify-content: flex-end;
+        }
+      }
+
+      .segmented-control {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        border: 2px solid var(--border);
+        border-radius: 6px;
+        background-color: var(--surface);
+        padding: 4px;
+        box-shadow: 3px 3px 0 0 var(--shadow-color);
+      }
+
+      .seg-btn {
+        border: 1px solid transparent;
+        border-radius: 4px;
+        background: transparent;
+        color: var(--text-muted);
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 150ms ease, color 150ms ease;
+      }
+
+      .seg-btn:hover {
+        color: var(--text);
+      }
+
+      .seg-btn.active {
+        background-color: var(--accent-yellow);
+        color: #09090b;
+        border-color: #09090b;
+      }
+
+      .neo-select {
+        border: 2px solid var(--border);
+        border-radius: 6px;
+        background-color: var(--surface);
+        color: var(--text);
+        padding: 8px 12px;
+        font-size: 12px;
+        font-weight: 700;
+        box-shadow: 3px 3px 0 0 var(--shadow-color);
+        cursor: pointer;
+      }
+
+      .lang-bar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        margin-bottom: 28px;
+      }
+
+      .lang-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 2px solid var(--border);
+        border-radius: 6px;
+        background-color: var(--surface);
+        color: var(--text);
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 150ms ease, transform 150ms ease;
+      }
+
+      .lang-btn:hover {
+        background-color: var(--surface-soft);
+      }
+
+      .lang-btn.active {
+        background-color: var(--accent-blue);
+        color: #ffffff;
+        box-shadow: 2px 2px 0 0 var(--shadow-color);
+      }
+
+      .lang-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 9999px;
+        border: 1.5px solid #09090b;
+        flex-shrink: 0;
+      }
+
+      /* Grid 2 Kolom Sesuai Sketsa */
+      .repo-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .repo-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .repo-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--surface);
+        padding: 24px;
+        box-shadow: 5px 5px 0 0 var(--shadow-color);
+        transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .repo-card:hover {
+        transform: translate(2px, 2px);
+        box-shadow: 3px 3px 0 0 var(--shadow-color);
+      }
+
+      .repo-meta-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-muted);
+        margin-bottom: 12px;
+      }
+
+      .repo-name-link {
+        display: inline-block;
+        font-family: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.25;
+        word-break: break-word;
+      }
+
+      .repo-name-link:hover {
+        color: var(--accent-blue);
+      }
+
+      html.dark .repo-name-link:hover {
+        color: var(--accent-yellow);
+      }
+
+      .repo-desc {
+        margin-top: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.55;
+        color: var(--text-muted);
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .repo-card-footer {
+        margin-top: 22px;
+        padding-top: 14px;
+        border-top: 2px solid rgba(113, 113, 122, 0.25);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 12px;
+      }
+
+      .repo-stats {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-weight: 600;
+        color: var(--text-muted);
+        min-width: 0;
+      }
+
+      .stat-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+      }
+
+      .repo-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .state-box {
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--surface);
+        box-shadow: 5px 5px 0 0 var(--shadow-color);
+        padding: 40px 24px;
+        text-align: center;
+      }
+
+      .error-box {
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--danger-bg);
+        color: var(--danger-text);
+        box-shadow: 4px 4px 0 0 var(--shadow-color);
+        padding: 20px;
+        margin-bottom: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .skeleton-card {
+        height: 184px;
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--surface);
+        box-shadow: 4px 4px 0 0 var(--shadow-color);
+        opacity: 0.7;
+      }
+
+      .pagination-row {
+        margin-top: 36px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      /* =====================================================================
+       * FOOTER & MODAL PANDUAN EDIT KODE
+       * ===================================================================== */
+      .site-footer {
+        margin-top: auto;
+        padding-top: 28px;
+        padding-bottom: 28px;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .footer-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .link-btn {
+        border: none;
+        background: transparent;
+        padding: 0;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+        text-underline-offset: 4px;
+      }
+
+      .link-btn:hover,
+      .footer-links a:hover {
+        color: var(--accent-blue);
+        text-decoration: underline;
+      }
+
+      html.dark .link-btn:hover,
+      html.dark .footer-links a:hover {
+        color: var(--accent-yellow);
+      }
+
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(0, 0, 0, 0.65);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+      }
+
+      .modal-backdrop.open {
+        display: flex;
+      }
+
+      .modal-card {
+        width: 100%;
+        max-width: 640px;
+        max-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        background-color: var(--surface);
+        box-shadow: 6px 6px 0 0 var(--shadow-color);
+        overflow: hidden;
+      }
+
+      .modal-header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 24px;
+        background-color: var(--surface-soft);
+        border-bottom: 2px solid var(--border);
+      }
+
+      .modal-body {
+        padding: 24px;
+        overflow-y: auto;
+        font-size: 13px;
+        line-height: 1.6;
+      }
+
+      .modal-body pre {
+        margin: 12px 0 0;
+        padding: 14px;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        background-color: var(--surface-muted);
+        overflow-x: auto;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 12px;
+      }
+
+      .modal-footer {
+        display: flex;
+        justify-content: flex-end;
+        padding: 14px 24px;
+        border-top: 2px solid var(--border);
+        background-color: var(--surface-muted);
+      }
+
+      .spin {
+        animation: spin 0.9s linear infinite;
+      }
+
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER (3 ZONA) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a id="brand-name" href="#profil" class="brand-link">Muaz.</a>
+
+        <nav aria-label="Navigasi utama" class="nav-links">
+          <a href="#profil">Profil</a>
+          <a href="#repository">Repository</a>
+          <a id="nav-portfolio" href="https://haqi127.github.io/Story_Typograph/" target="_blank" rel="noopener noreferrer">Portofolio</a>
+          <a id="nav-contact" href="mailto:muadzalbaihaqi87@gmail.com">Kontak</a>
+        </nav>
+
+        <a
+          id="header-github-cta"
+          href="https://github.com/haqi127"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="neo-btn neo-btn-yellow"
+        >
+          <span>GitHub</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main style="flex: 1;">
+      <!-- BAGIAN 1: FOTO PROFIL BULAT (KIRI) + NAMA, DESKRIPSI, TOMBOL PORTOFOLIO & MEDSOS (KANAN) -->
+      <section id="profil" class="section-divider profile-section">
+        <div class="container">
+          <div class="profile-box">
+            <div class="profile-photo-col">
+              <div id="avatar-container" class="avatar-circle" aria-label="Emblem profil Muaz Al Baihaqi">
+                <!-- Emblem Geometris Non-Wajah Bawaan (100% Standalone) -->
+                <svg viewBox="0 0 240 240" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emblem geometris tanpa wajah">
+                  <rect width="240" height="240" fill="#F4F2EA"/>
+                  <circle cx="102" cy="108" r="56" fill="none" stroke="#09090B" stroke-width="14"/>
+                  <circle cx="140" cy="132" r="52" fill="none" stroke="#2563EB" stroke-width="14"/>
+                  <circle cx="122" cy="118" r="36" fill="none" stroke="#FACC15" stroke-width="10"/>
+                  <circle cx="102" cy="108" r="56" fill="none" stroke="#09090B" stroke-width="14" stroke-dasharray="140 220"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="profile-info-col">
+              <div class="profile-row">
+                <h1 id="profile-full-name" class="profile-name">Muaz Al Baihaqi</h1>
+              </div>
+
+              <div class="profile-row profile-row-desc">
+                <p id="profile-description" class="profile-bio">
+                  Software developer yang berfokus membangun aplikasi web modern, antarmuka bersih, dan arsitektur kode yang mudah dirawat.
+                </p>
+              </div>
+
+              <div id="profile-actions" class="profile-row profile-row-actions">
+                <!-- Tombol Portofolio & Media Sosial diisi otomatis dari SITE_CONFIG -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAGIAN 2: REPOSITORY (GRID 2 KOLOM) -->
+      <section id="repository" class="section-divider repo-section">
+        <div class="container">
+          <div class="repo-header">
+            <div>
+              <h2 class="repo-title">Repository</h2>
+              <p id="repo-count-subtitle" class="repo-subtitle tabular-nums">Memuat repository...</p>
+            </div>
+
+            <div class="header-actions">
+              <button id="btn-reload" type="button" class="neo-btn">
+                <svg id="reload-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+                <span>Segarkan</span>
+              </button>
+
+              <button id="btn-theme" type="button" class="neo-btn neo-btn-yellow">
+                <span id="theme-label">Mode Gelap</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input
+                id="search-input"
+                type="search"
+                class="neo-input"
+                placeholder="Cari nama atau deskripsi repository..."
+                aria-label="Cari repository"
+              />
+            </div>
+
+            <div class="filter-group-right">
+              <div role="group" aria-label="Filter tipe repository" class="segmented-control">
+                <button type="button" class="seg-btn active" data-type="all">Semua</button>
+                <button type="button" class="seg-btn" data-type="sources">Proyek Asli</button>
+                <button type="button" class="seg-btn" data-type="forks">Fork</button>
+              </div>
+
+              <select id="sort-select" class="neo-select" aria-label="Urutkan repository">
+                <option value="updated">Terbaru Diperbarui</option>
+                <option value="stars">Bintang Terbanyak</option>
+                <option value="forks">Fork Terbanyak</option>
+                <option value="name">Nama (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="language-bar" class="lang-bar"></div>
+          <div id="error-container"></div>
+          <div id="repo-grid" class="repo-grid"></div>
+          <div id="pagination-container" class="pagination-row"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p id="footer-copy">© 2026 Muaz Al Baihaqi</p>
+        <div class="footer-links">
+          <button id="btn-open-guide" type="button" class="link-btn">Panduan Edit Kode</button>
+          <a href="#profil">Kembali ke atas</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL PANDUAN EDIT KODE -->
+    <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="guide-title" style="font-size: 20px; font-weight: 700;">Panduan Edit Kode (1 File HTML)</h2>
+            <p style="margin-top: 4px; font-size: 12px; color: var(--text-muted);">
+              Semua kode berada di satu file <strong>index.html</strong>.
+            </p>
+          </div>
+          <button id="btn-close-guide" type="button" class="neo-btn neo-btn-sm" aria-label="Tutup panduan">Tutup</button>
+        </div>
+        <div class="modal-body">
+          <p>
+            Untuk mengubah nama, deskripsi, tombol portofolio, daftar media sosial, atau username GitHub,
+            buka file <strong>index.html</strong> lalu cari bagian <code>const SITE_CONFIG = { ... };</code> di dalam tag <code>&lt;script&gt;</code>:
+          </p>
+          <pre>const SITE_CONFIG = {
+  brandName: 'Muaz.',
+  fullName: 'Muaz Al Baihaqi',
+  shortDescription: 'Deskripsi singkat Anda...',
+  portfolioButton: {
+    label: 'Buka Portofolio',
+    url: 'https://haqi127.github.io/Story_Typograph/',
+  },
+  socialLinks: [
+    { label: 'GitHub', url: 'https://github.com/haqi127', platform: 'github' },
+  ],
+  githubUsername: 'haqi127',
+};</pre>
+        </div>
+        <div class="modal-footer">
+          <button id="btn-ok-guide" type="button" class="neo-btn neo-btn-yellow">Mengerti</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      /* =====================================================================
+       * 1. KONFIGURASI UTAMA (CUKUP EDIT BAGIAN INI SAJA!)
+       * ===================================================================== */
+      const SITE_CONFIG = {
+        brandName: 'Muaz.',
+        fullName: 'Muaz Al Baihaqi',
+        shortDescription:
+          'Software developer yang berfokus membangun aplikasi web modern, antarmuka bersih, dan arsitektur kode yang mudah dirawat.',
+        portfolioButton: {
+          label: 'Buka Portofolio',
+          url: 'https://haqi127.github.io/',
+        },
+        socialLinks: [
+          { label: 'GitHub', url: 'https://github.com/haqi127', platform: 'github' },
+          { label: 'LinkedIn', url: 'https://linkedin.com', platform: 'linkedin' },
+          { label: 'Instagram', url: 'https://instagram.com', platform: 'instagram' },
+          { label: 'Email', url: 'mailto:muazalbaihaqi@proton.me', platform: 'email' },
+        ],
+        /* Kosongkan '' untuk memakai emblem geometris bulat bawaan tanpa wajah */
+        customAvatarUrl: '',
+        /* Username GitHub Anda */
+        githubUsername: 'haqi127',
+        email: 'muadzalbaihaqi87@gmail.com',
+        defaultTheme: 'dark',
+        reposPerPage: 10,
+        /* Opsional: timpa tautan web atau deskripsi repository tertentu */
+        repositoryOverrides: [
+          {
+            repoName: 'Story_Typograph',
+            customDemoUrl: 'https://haqi127.github.io/Story_Typograph/',
+          },
+        ],
+        /* Opsional: tambah link repository manual di luar GitHub API */
+        manualRepositories: [],
+      };
+
+      /* =====================================================================
+       * 2. STATE & PENGAMBILAN DATA GITHUB
+       * ===================================================================== */
+      const THEME_STORAGE_KEY = 'arsip_kode_theme';
+      const LANGUAGE_COLORS = {
+        TypeScript: '#2563EB',
+        JavaScript: '#CA8A04',
+        Python: '#0284C7',
+        Go: '#0891B2',
+        Rust: '#EA580C',
+        Java: '#B45309',
+        PHP: '#4F46E5',
+        Ruby: '#E11D48',
+        HTML: '#DC2626',
+        CSS: '#7C3AED',
+        Dart: '#0D9488',
+        Kotlin: '#9333EA',
+        Swift: '#F97316',
+        'C#': '#16A34A',
+        'C++': '#DB2777',
+        Shell: '#4D7C0F',
+        Vue: '#059669',
+      };
+
+      const state = {
+        theme: localStorage.getItem(THEME_STORAGE_KEY) === 'dark' ? 'dark' : SITE_CONFIG.defaultTheme,
+        repositories: [],
+        isLoading: true,
+        error: null,
+        searchQuery: '',
+        selectedLanguage: 'ALL',
+        typeFilter: 'all',
+        sortBy: 'updated',
+        visibleCount: SITE_CONFIG.reposPerPage,
+      };
+
+      function applyTheme(theme) {
+        state.theme = theme;
+        document.documentElement.classList.toggle('dark', theme === 'dark');
+        try {
+          localStorage.setItem(THEME_STORAGE_KEY, theme);
+        } catch (_) {}
+        const label = document.getElementById('theme-label');
+        if (label) {
+          label.textContent = theme === 'dark' ? 'Mode Terang' : 'Mode Gelap';
+        }
+      }
+
+      function escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text == null ? '' : String(text);
+        return div.innerHTML;
+      }
+
+      function formatNumber(num) {
+        return new Intl.NumberFormat('id-ID').format(num);
+      }
+
+      function formatRelativeDate(isoDate) {
+        const date = new Date(isoDate);
+        if (Number.isNaN(date.getTime())) return '-';
+        const diffDays = Math.floor((Date.now() - date.getTime()) / (1000 * 60 * 60 * 24));
+        if (diffDays <= 0) return 'Hari ini';
+        if (diffDays === 1) return 'Kemarin';
+        if (diffDays < 30) return diffDays + ' hari lalu';
+        const diffMonths = Math.floor(diffDays / 30);
+        if (diffMonths < 12) return diffMonths + ' bulan lalu';
+        return date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+
+      function getSocialIconSvg(platform) {
+        if (platform === 'linkedin') {
+          return '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>';
+        }
+        if (platform === 'instagram') {
+          return '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>';
+        }
+        if (platform === 'email') {
+          return '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>';
+        }
+        return '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>';
+      }
+
+      const ARROW_UP_RIGHT =
+        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>';
+
+      function renderProfileSection() {
+        document.getElementById('brand-name').textContent = SITE_CONFIG.brandName;
+        document.getElementById('profile-full-name').textContent = SITE_CONFIG.fullName;
+        document.getElementById('profile-description').textContent = SITE_CONFIG.shortDescription;
+        document.getElementById('nav-portfolio').href = SITE_CONFIG.portfolioButton.url;
+        document.getElementById('nav-contact').href = 'mailto:' + SITE_CONFIG.email;
+        document.getElementById('header-github-cta').href = 'https://github.com/' + SITE_CONFIG.githubUsername;
+        document.getElementById('footer-copy').textContent = '© ' + new Date().getFullYear() + ' ' + SITE_CONFIG.fullName;
+
+        if (SITE_CONFIG.customAvatarUrl) {
+          const avatarContainer = document.getElementById('avatar-container');
+          avatarContainer.innerHTML =
+            '<img src="' + escapeHtml(SITE_CONFIG.customAvatarUrl) + '" alt="Foto profil ' + escapeHtml(SITE_CONFIG.fullName) + '" referrerpolicy="no-referrer" />';
+        }
+
+        const actionsEl = document.getElementById('profile-actions');
+        const portfolioHtml =
+          '<a href="' +
+          escapeHtml(SITE_CONFIG.portfolioButton.url) +
+          '" target="_blank" rel="noopener noreferrer" class="neo-btn neo-btn-blue">' +
+          '<span>' + escapeHtml(SITE_CONFIG.portfolioButton.label) + '</span>' +
+          ARROW_UP_RIGHT +
+          '</a>';
+
+        const socialsHtml = SITE_CONFIG.socialLinks
+          .map((item) => {
+            const isMail = item.url.startsWith('mailto:');
+            const targetAttrs = isMail ? '' : ' target="_blank" rel="noopener noreferrer"';
+            return (
+              '<a href="' +
+              escapeHtml(item.url) +
+              '"' +
+              targetAttrs +
+              ' class="neo-btn">' +
+              getSocialIconSvg(item.platform) +
+              '<span>' + escapeHtml(item.label) + '</span>' +
+              ARROW_UP_RIGHT +
+              '</a>'
+            );
+          })
+          .join('');
+
+        actionsEl.innerHTML = portfolioHtml + socialsHtml;
+      }
+
+      async function loadRepositories() {
+        state.isLoading = true;
+        state.error = null;
+        document.getElementById('reload-icon').classList.add('spin');
+        document.getElementById('btn-reload').disabled = true;
+        renderRepositories();
+
+        try {
+          const username = SITE_CONFIG.githubUsername.trim();
+          const allRaw = [];
+          let page = 1;
+
+          while (page <= 15) {
+            const res = await fetch(
+              'https://api.github.com/users/' +
+                encodeURIComponent(username) +
+                '/repos?per_page=100&page=' +
+                page +
+                '&sort=updated',
+              { headers: { Accept: 'application/vnd.github+json' } }
+            );
+
+            if (res.status === 404) {
+              throw new Error('Akun GitHub "' + username + '" tidak ditemukan.');
+            }
+            if (res.status === 403) {
+              throw new Error('Batas permintaan GitHub API tercapai sementara. Coba lagi beberapa menit lagi.');
+            }
+            if (!res.ok) {
+              throw new Error('Gagal mengambil repository (HTTP ' + res.status + ').');
+            }
+
+            const batch = await res.json();
+            allRaw.push(...batch);
+            if (batch.length < 100) break;
+            page += 1;
+          }
+
+          const mappedGithub = allRaw.map((raw) => {
+            const override = SITE_CONFIG.repositoryOverrides.find(
+              (o) => o.repoName.toLowerCase() === raw.name.toLowerCase()
+            );
+            const homepage =
+              override?.customDemoUrl ??
+              (raw.homepage && raw.homepage.trim() !== '' ? raw.homepage : null);
+            const ownerLogin = (raw.owner?.login || username).toLowerCase();
+            const pagesUrl = raw.has_pages ? 'https://' + ownerLogin + '.github.io/' + raw.name + '/' : null;
+            return {
+              id: raw.id,
+              name: raw.name,
+              description:
+                override?.customDescription ?? raw.description ?? 'Belum ada deskripsi untuk repository ini.',
+              htmlUrl: raw.html_url,
+              webUrl: homepage || pagesUrl || raw.html_url,
+              language: raw.language || null,
+              stargazersCount: raw.stargazers_count || 0,
+              forksCount: raw.forks_count || 0,
+              topics: Array.isArray(raw.topics) ? raw.topics : [],
+              isFork: Boolean(raw.fork),
+              isArchived: Boolean(raw.archived),
+              isManual: false,
+              pushedAt: raw.pushed_at || raw.updated_at,
+            };
+          });
+
+          const mappedManual = SITE_CONFIG.manualRepositories.map((m, idx) => ({
+            id: -1000 - idx,
+            name: m.name,
+            description: m.description,
+            htmlUrl: m.htmlUrl,
+            webUrl: m.homepage || m.htmlUrl,
+            language: m.language || null,
+            stargazersCount: m.stargazersCount || 0,
+            forksCount: m.forksCount || 0,
+            topics: m.topics || [],
+            isFork: false,
+            isArchived: false,
+            isManual: true,
+            pushedAt: m.updatedAt || new Date().toISOString(),
+          }));
+
+          state.repositories = [...mappedManual, ...mappedGithub];
+        } catch (err) {
+          state.error = err instanceof Error ? err.message : 'Terjadi kesalahan saat memuat repository.';
+        } finally {
+          state.isLoading = false;
+          document.getElementById('reload-icon').classList.remove('spin');
+          document.getElementById('btn-reload').disabled = false;
+          renderRepositories();
+        }
+      }
+
+      function getFilteredRepositories() {
+        const query = state.searchQuery.trim().toLowerCase();
+        const filtered = state.repositories.filter((repo) => {
+          if (state.typeFilter === 'sources' && repo.isFork) return false;
+          if (state.typeFilter === 'forks' && !repo.isFork) return false;
+          if (state.selectedLanguage !== 'ALL' && repo.language !== state.selectedLanguage) return false;
+          if (query) {
+            const haystack = [repo.name, repo.description, repo.language || '', ...repo.topics]
+              .join(' ')
+              .toLowerCase();
+            if (!haystack.includes(query)) return false;
+          }
+          return true;
+        });
+
+        return filtered.sort((a, b) => {
+          if (state.sortBy === 'stars') return b.stargazersCount - a.stargazersCount;
+          if (state.sortBy === 'forks') return b.forksCount - a.forksCount;
+          if (state.sortBy === 'name') return a.name.localeCompare(b.name);
+          return new Date(b.pushedAt).getTime() - new Date(a.pushedAt).getTime();
+        });
+      }
+
+      function renderLanguageBar() {
+        const barEl = document.getElementById('language-bar');
+        const counts = new Map();
+        for (const repo of state.repositories) {
+          if (repo.language) {
+            counts.set(repo.language, (counts.get(repo.language) || 0) + 1);
+          }
+        }
+        const top = Array.from(counts.entries())
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 8);
+
+        if (top.length === 0) {
+          barEl.innerHTML = '';
+          return;
+        }
+
+        const allBtn =
+          '<button type="button" class="lang-btn ' +
+          (state.selectedLanguage === 'ALL' ? 'active' : '') +
+          '" data-lang="ALL">Semua Bahasa</button>';
+
+        const langBtns = top
+          .map(([lang, count]) => {
+            const color = LANGUAGE_COLORS[lang] || '#52525B';
+            const activeClass = state.selectedLanguage === lang ? 'active' : '';
+            return (
+              '<button type="button" class="lang-btn tabular-nums ' +
+              activeClass +
+              '" data-lang="' +
+              escapeHtml(lang) +
+              '">' +
+              '<span class="lang-dot" style="background-color:' + color + ';" aria-hidden="true"></span>' +
+              '<span>' + escapeHtml(lang) + '</span>' +
+              '<span style="opacity:0.75;">(' + count + ')</span>' +
+              '</button>'
+            );
+          })
+          .join('');
+
+        barEl.innerHTML = allBtn + langBtns;
+        barEl.querySelectorAll('button[data-lang]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.selectedLanguage = btn.getAttribute('data-lang') || 'ALL';
+            state.visibleCount = SITE_CONFIG.reposPerPage;
+            renderRepositories();
+          });
+        });
+      }
+
+      function renderRepositories() {
+        const subtitleEl = document.getElementById('repo-count-subtitle');
+        const errorEl = document.getElementById('error-container');
+        const gridEl = document.getElementById('repo-grid');
+        const paginationEl = document.getElementById('pagination-container');
+
+        renderLanguageBar();
+
+        if (state.error) {
+          errorEl.innerHTML =
+            '<div role="alert" class="error-box">' +
+            '<div><strong>Gagal memuat repository</strong><p style="margin-top:4px;font-size:13px;">' +
+            escapeHtml(state.error) +
+            '</p></div>' +
+            '<button id="btn-retry" type="button" class="neo-btn neo-btn-sm">Coba Lagi</button>' +
+            '</div>';
+          document.getElementById('btn-retry').addEventListener('click', loadRepositories);
+        } else {
+          errorEl.innerHTML = '';
+        }
+
+        if (state.isLoading) {
+          subtitleEl.textContent = 'Memuat repository @' + SITE_CONFIG.githubUsername + '...';
+          gridEl.innerHTML = '<div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>';
+          paginationEl.innerHTML = '';
+          return;
+        }
+
+        const filtered = getFilteredRepositories();
+        const displayed = filtered.slice(0, state.visibleCount);
+        subtitleEl.textContent =
+          formatNumber(displayed.length) +
+          ' dari ' +
+          formatNumber(filtered.length) +
+          ' repository · @' +
+          SITE_CONFIG.githubUsername;
+
+        if (!state.error && filtered.length === 0) {
+          gridEl.innerHTML = '';
+          paginationEl.innerHTML =
+            '<div class="state-box" style="width:100%;">' +
+            '<h3 style="font-size:20px;font-weight:700;">Tidak ada repository yang cocok</h3>' +
+            '<p style="margin-top:6px;font-size:14px;color:var(--text-muted);">Coba ubah kata kunci pencarian atau pilih filter Semua Bahasa.</p>' +
+            '<button id="btn-reset-filters" type="button" class="neo-btn neo-btn-yellow" style="margin-top:18px;">Reset Filter</button>' +
+            '</div>';
+          document.getElementById('btn-reset-filters').addEventListener('click', () => {
+            state.searchQuery = '';
+            state.selectedLanguage = 'ALL';
+            state.typeFilter = 'all';
+            state.visibleCount = SITE_CONFIG.reposPerPage;
+            document.getElementById('search-input').value = '';
+            document.querySelectorAll('.seg-btn').forEach((b) => {
+              b.classList.toggle('active', b.getAttribute('data-type') === 'all');
+            });
+            renderRepositories();
+          });
+          return;
+        }
+
+        gridEl.innerHTML = displayed
+          .map((repo) => {
+            const hasLivePage = repo.webUrl !== repo.htmlUrl;
+            const typeLabel = (repo.isFork ? 'Fork' : repo.isManual ? 'Manual' : 'Sumber') + (repo.isArchived ? ' · Arsip' : '');
+            const langColor = LANGUAGE_COLORS[repo.language] || '#52525B';
+
+            return (
+              '<article class="repo-card">' +
+              '<div>' +
+              '<div class="repo-meta-top">' +
+              '<span>' + escapeHtml(typeLabel) + '</span>' +
+              '<span class="tabular-nums">' + escapeHtml(formatRelativeDate(repo.pushedAt)) + '</span>' +
+              '</div>' +
+              '<a href="' + escapeHtml(repo.webUrl) + '" target="_blank" rel="noopener noreferrer" class="repo-name-link">' +
+              escapeHtml(repo.name) +
+              '</a>' +
+              '<p class="repo-desc">' + escapeHtml(repo.description) + '</p>' +
+              '</div>' +
+              '<div class="repo-card-footer">' +
+              '<div class="repo-stats tabular-nums">' +
+              (repo.language
+                ? '<span class="stat-item"><span class="lang-dot" style="background-color:' + langColor + ';" aria-hidden="true"></span><span>' + escapeHtml(repo.language) + '</span></span>'
+                : '') +
+              '<span class="stat-item">' +
+              '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>' +
+              '<span>' + formatNumber(repo.stargazersCount) + '</span>' +
+              '</span>' +
+              '<span class="stat-item">' +
+              '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>' +
+              '<span>' + formatNumber(repo.forksCount) + '</span>' +
+              '</span>' +
+              '</div>' +
+              '<div class="repo-actions">' +
+              (hasLivePage
+                ? '<a href="' + escapeHtml(repo.htmlUrl) + '" target="_blank" rel="noopener noreferrer" class="neo-btn neo-btn-sm">Kode</a>'
+                : '') +
+              '<a href="' + escapeHtml(repo.webUrl) + '" target="_blank" rel="noopener noreferrer" class="neo-btn neo-btn-yellow neo-btn-sm">' +
+              '<span>' + (hasLivePage ? 'Buka Web' : 'Buka Repo') + '</span>' +
+              ARROW_UP_RIGHT +
+              '</a>' +
+              '</div>' +
+              '</div>' +
+              '</article>'
+            );
+          })
+          .join('');
+
+        if (state.visibleCount < filtered.length) {
+          const remaining = Math.min(SITE_CONFIG.reposPerPage, filtered.length - state.visibleCount);
+          paginationEl.innerHTML =
+            '<button id="btn-load-more" type="button" class="neo-btn">Muat ' + remaining + ' Lainnya</button>' +
+            '<button id="btn-show-all" type="button" class="neo-btn neo-btn-blue">Tampilkan Semua (' + formatNumber(filtered.length) + ')</button>';
+
+          document.getElementById('btn-load-more').addEventListener('click', () => {
+            state.visibleCount += SITE_CONFIG.reposPerPage;
+            renderRepositories();
+          });
+          document.getElementById('btn-show-all').addEventListener('click', () => {
+            state.visibleCount = filtered.length;
+            renderRepositories();
+          });
+        } else {
+          paginationEl.innerHTML = '';
+        }
+      }
+
+      /* =====================================================================
+       * 3. INISIALISASI EVENT & RENDER AWAL
+       * ===================================================================== */
+      applyTheme(state.theme);
+      renderProfileSection();
+      loadRepositories();
+
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+      });
+
+      document.getElementById('btn-reload').addEventListener('click', loadRepositories);
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        state.visibleCount = SITE_CONFIG.reposPerPage;
+        renderRepositories();
+      });
+
+      document.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.typeFilter = btn.getAttribute('data-type') || 'all';
+          state.visibleCount = SITE_CONFIG.reposPerPage;
+          document.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderRepositories();
+        });
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        state.visibleCount = SITE_CONFIG.reposPerPage;
+        renderRepositories();
+      });
+
+      const guideModal = document.getElementById('guide-modal');
+      const closeGuide = () => guideModal.classList.remove('open');
+      document.getElementById('btn-open-guide').addEventListener('click', () => guideModal.classList.add('open'));
+      document.getElementById('btn-close-guide').addEventListener('click', closeGuide);
+      document.getElementById('btn-ok-guide').addEventListener('click', closeGuide);
+      guideModal.addEventListener('click', (e) => {
+        if (e.target === guideModal) closeGuide();
+      });
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && guideModal.classList.contains('open')) closeGuide();
+      });
+    </script>
+  </body>
+</html>
